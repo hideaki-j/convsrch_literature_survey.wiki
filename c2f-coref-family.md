@@ -1,4 +1,4 @@
-
+- Original? [Higher-order Coreference Resolution with Coarse-to-fine Inference (NAACL-HLT18)](https://aclanthology.org/N18-2108/)
 - [BERT for Coreference Resolution: Baselines and Analysis (EMNLP19)](https://aclanthology.org/D19-1588/) ([summary](https://github.com/hideaki-j/convsrch_literature_survey/issues/8))
   - Joshi et al. proposed BERT-based CR method to employ BERT's ability of passage-level understanding. The model achieved SOTA on the GAP and OntoNotes benchmarks. The qualitative analysis showed that (1) handling pronouns in conversations and (2) mention paraphrasing are still difficult for the model.
 - [SpanBERT: Improving Pre-training by Representing and Predicting Spans (TACL20)](https://arxiv.org/abs/1907.10529)
